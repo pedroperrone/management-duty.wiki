@@ -6,4 +6,5 @@ Fluxo de desenvolvimento:
 * Evitar ao máximo mesclar PRs que estejam aumentando o número de issues no Codeclimate.
 
 Regras de codestyle:
+
 Seguir o Ruby Style Guide (https://github.com/rubensmabueno/ruby-style-guide/blob/master/README-PT-BR.md), que contém regras como usar dois espaços para nível de identação, usar espaços entre operadores aritméticos e pôr uma linha vazia no fim do arquivo.
